@@ -2,7 +2,7 @@
 
 **一本书 20 万字，半小时变成你能讲出来的 5000 字——精读前的筛选器。**
 
-[![Version](https://img.shields.io/badge/version-v1.1.0-blue)]() [![Platform](https://img.shields.io/badge/platform-WorkBuddy%20%7C%20Hermes%20%7C%20Claude%20%7C%20ChatGPT-green)]() [![License](https://img.shields.io/badge/license-MIT-orange)]()
+[![Version](https://img.shields.io/badge/version-v1.1.1-blue)]() [![Platform](https://img.shields.io/badge/platform-WorkBuddy%20%7C%20Hermes%20%7C%20Claude%20%7C%20ChatGPT-green)]() [![License](https://img.shields.io/badge/license-MIT-orange)]()
 
 ---
 
