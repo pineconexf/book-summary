@@ -2,7 +2,7 @@
 name: book-summary
 slug: songguo-book-summary
 displayName: 全书概要
-version: 1.1.0
+version: 1.1.1
 summary: 一本书 20 万字压缩成半小时能读完、读完能讲出来的概要——精读前的筛选器
 description: >-
   长内容结构化压缩工具。将一本书（或报告/论文/行业长文）压缩为结构化概要，
